@@ -19,6 +19,12 @@ was expected. Furthermore, virtual hydrophones in the northern sections of Barne
 logged higher detections, and the virtual sharks exhibited higher velocities during the 
 nighttime hours.
 
+Data access:
+The high-resolution 15-day ROMS raster stacks required for this simulation:
+https://drive.google.com/drive/folders/1qp2v3nriPngg1p4VD1tNhSStkmCvCWzD?usp=drive_link
+Download the files from the link above and place them into the 'data' folder in this project's directory.
+
+
 Citations:
 
 Brownscombe, J.W. (2025). positionR: Tools for Analyzing Acoustic Telemetry Data -
